@@ -1,0 +1,1 @@
+{"name":"eduguru-backend","version":"1.0.0","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"@anthropic-ai/sdk":"^0.40.0","@google-cloud/text-to-speech":"^5.0.0","dotenv":"^16.4.5","express":"^4.19.2","firebase-admin":"^12.0.0"}}
